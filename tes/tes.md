@@ -52,4 +52,4 @@ Instagram: @usernameanda
 
 GitHub: github.com/usernameanda
 
-"[Tulis kutipan favorit atau prinsip hidup Anda di bagian ini]"
+"[Tulis kutipan favorit atau prinsip hidup Anda di bagian
